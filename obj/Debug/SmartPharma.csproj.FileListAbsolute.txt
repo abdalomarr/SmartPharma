@@ -1,0 +1,14 @@
+C:\Users\HP\source\repos\SmartPharma\obj\Debug\SmartPharma.csprojAssemblyReference.cache
+C:\Users\HP\source\repos\SmartPharma\obj\Debug\SmartPharma.CompanyForm.resources
+C:\Users\HP\source\repos\SmartPharma\obj\Debug\SmartPharma.InventoryForm.resources
+C:\Users\HP\source\repos\SmartPharma\obj\Debug\SmartPharma.LoginForm.resources
+C:\Users\HP\source\repos\SmartPharma\obj\Debug\SmartPharma.MainForm.resources
+C:\Users\HP\source\repos\SmartPharma\obj\Debug\SmartPharma.POSForm.resources
+C:\Users\HP\source\repos\SmartPharma\obj\Debug\SmartPharma.Properties.Resources.resources
+C:\Users\HP\source\repos\SmartPharma\obj\Debug\SmartPharma.ReportsForm.resources
+C:\Users\HP\source\repos\SmartPharma\obj\Debug\SmartPharma.csproj.GenerateResource.cache
+C:\Users\HP\source\repos\SmartPharma\bin\Debug\SmartPharma.exe.config
+C:\Users\HP\source\repos\SmartPharma\bin\Debug\SmartPharma.exe
+C:\Users\HP\source\repos\SmartPharma\bin\Debug\SmartPharma.pdb
+C:\Users\HP\source\repos\SmartPharma\obj\Debug\SmartPharma.exe
+C:\Users\HP\source\repos\SmartPharma\obj\Debug\SmartPharma.pdb

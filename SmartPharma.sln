@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.29318.209
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SmartPharma", "SmartPharma.csproj", "{F47B4A50-F5E8-4D0E-A0E1-F7EBDED00FFD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F47B4A50-F5E8-4D0E-A0E1-F7EBDED00FFD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F47B4A50-F5E8-4D0E-A0E1-F7EBDED00FFD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F47B4A50-F5E8-4D0E-A0E1-F7EBDED00FFD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F47B4A50-F5E8-4D0E-A0E1-F7EBDED00FFD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {03A08095-7F26-4D67-942C-1FE011D7DB0E}
+	EndGlobalSection
+EndGlobal
